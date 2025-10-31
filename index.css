@@ -1,0 +1,58 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+#parinte{
+  width: 100%;
+  height: 100vh;
+  border: 1px solid black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  background-color: rgba(0, 0, 0, 0.323);
+}
+
+.timer{
+  display: flex;
+  font-size: 5rem;
+  font-family: monospace;
+  backdrop-filter: blur(3px);
+  color: white;
+}
+
+.btn-parinte{
+  margin-top: 20px;
+  display: flex;
+  gap: 30px;
+}
+
+body{
+  background-image: url("./images/nature.avif");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+.t-btn{
+  width: 100px;
+  height: 40px;
+  border-radius: 10px;
+  font-size: 1.4rem;
+  border: none;
+  font-weight: 600;
+  background: linear-gradient(to bottom right, red , orange, yellow, green);
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.t-btn:hover{
+  scale: 1.2;
+  background: linear-gradient(to bottom right, green , orange, yellow, red);
+}
+
+.t-btn:active{
+  scale: 0.8;
+}
